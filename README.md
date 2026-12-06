@@ -108,6 +108,10 @@ Founder-first discovery: spotlights on individual founders and the stories behin
 
 opensourcestartups.com is a curated directory and resource platform for open-source software (OSS) projects and companies. It helps developers, founders, and IT professionals discover, evaluate, and compare self-hostable open-source alternatives to popular proprietary software (SaaS).
 
+### RadarMakers
+**[radarmakers.com](https://radarmakers.com)** · Free
+
+A free launch directory for indie makers and small teams. Products are reviewed by hand before they go live, and each one gets a public listing page with ratings and comments. Free to submit, no paid tier required to be listed.
 ### Indie Hackers
 **[indiehackers.com](https://www.indiehackers.com)** · Free
 
