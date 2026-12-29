@@ -38,6 +38,7 @@ A quick reality check before you start submitting everywhere: **traffic from any
 | [SaaS.fyi](#saasfyi) | Curated directory | Free | SaaS tools that want a human-vetted listing |
 | [Best Startup Tools](#best-startup-tools) | Ranked directory | Free | Founder/operator tools, voted by people |
 | [Startup Spotlight](#startup-spotlight) | Founder spotlights | Free | Founder stories & startup discovery |
+| [Altworthy](#altworthy) | Software directory | Free listing, optional paid placement | Software that replaces Big Tech apps |
 | [Indie Hackers](#indie-hackers) | Community + directory | Free | Feedback, transparency, peers |
 | [Buy Sell Startups — Startup Index](#buy-sell-startups--startup-index) | Marketplace index | Free | Discovering (and selling) micro-startups |
 
@@ -107,6 +108,11 @@ Founder-first discovery: spotlights on individual founders and the stories behin
 **[opensourcestartups.com](https://www.opensourcestartups.com)** · Free
 
 opensourcestartups.com is a curated directory and resource platform for open-source software (OSS) projects and companies. It helps developers, founders, and IT professionals discover, evaluate, and compare self-hostable open-source alternatives to popular proprietary software (SaaS).
+
+### Altworthy
+**[altworthy.com](https://altworthy.com/submit)** · Free listing, optional paid placement
+
+People leaving Big Tech can start with an app like Gmail, compare replacements and check who owns them. Makers sign in by email and verify their domain. Products owned by a tech giant are ineligible.
 
 ### Indie Hackers
 **[indiehackers.com](https://www.indiehackers.com)** · Free
